@@ -1,0 +1,170 @@
+[
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-16T04:07:48.775921"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-16T04:08:13.063323"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-16T04:18:01.148584"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-16T05:15:39.987183"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-16T07:30:21.720653"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-16T07:40:19.420508"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-17T03:09:07.823272"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-17T03:23:17.719491"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-17T03:24:29.319684"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-17T03:28:32.561359"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-17T03:40:45.633341"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-17T03:47:48.802083"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-17T03:48:45.937512"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-17T03:50:40.809669"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-17T03:52:04.193169"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-17T04:01:59.932887"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-17T04:02:00.072513"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-17T04:02:00.213089"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-17T04:50:36.391653"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-17T05:02:29.400973"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-17T05:09:37.002047"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-17T05:11:26.786943"
+  },
+  {
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "timestamp": "2026-02-17T05:32:49.896356"
+  },
+  {
+    "prompt_tokens": 250,
+    "completion_tokens": 150,
+    "total_tokens": 400,
+    "model": "gpt-4",
+    "timestamp": "2026-02-17T05:33:22.777605"
+  }
+]

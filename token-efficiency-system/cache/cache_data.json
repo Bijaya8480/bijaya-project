@@ -1,0 +1,20 @@
+{
+  "123eda918da3f4fdc3a1b9afec7b5366dd41d63573dd3f8ff6c11dcdc8f75a81": {
+    "prompt": "What is machine learning?",
+    "model": "gpt-3.5-turbo",
+    "response": {
+      "answer": "Machine learning is..."
+    },
+    "timestamp": "2026-02-17T05:32:49.956194",
+    "kwargs": {}
+  },
+  "4e2f19c08fe5b174a5f5fd9b982f5687a51940c054f4db65954d5db900a5991d": {
+    "prompt": "Explain neural networks",
+    "model": "gpt-4",
+    "response": {
+      "answer": "Neural networks are..."
+    },
+    "timestamp": "2026-02-17T05:33:22.783593",
+    "kwargs": {}
+  }
+}

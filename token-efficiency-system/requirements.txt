@@ -1,0 +1,9 @@
+# Token Efficiency System - Dependencies
+# Add your dependencies here
+# For example:
+# openai>=1.0.0
+# tiktoken>=0.5.0
+# hashlib (built-in)
+# json (built-in)
+# datetime (built-in)
+# pathlib (built-in)

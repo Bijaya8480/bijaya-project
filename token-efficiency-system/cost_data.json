@@ -1,0 +1,218 @@
+[
+  {
+    "timestamp": "2026-02-16T04:07:48.791878",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-16T04:08:13.065320",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-16T04:18:01.151575",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-16T05:15:39.991230",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-16T07:30:21.732688",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-16T07:40:19.422493",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-17T03:09:07.824267",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-17T03:23:17.722483",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-17T03:24:29.321683",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-17T03:28:32.562357",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-17T03:40:45.635336",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-17T03:47:48.806071",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-17T03:48:45.943494",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-17T03:50:40.812663",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-17T03:52:04.200132",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-17T04:01:59.934883",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-17T04:02:00.075508",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-17T04:02:00.214086",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-17T04:50:36.422897",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-17T05:02:29.402969",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-17T05:09:37.004036",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-17T05:11:26.788943",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-17T05:32:49.942232",
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "total_tokens": 150,
+    "model": "gpt-3.5-turbo",
+    "cost": 0.0002,
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-02-17T05:33:22.778612",
+    "prompt_tokens": 250,
+    "completion_tokens": 150,
+    "total_tokens": 400,
+    "model": "gpt-4",
+    "cost": 0.0165,
+    "metadata": {}
+  }
+]
